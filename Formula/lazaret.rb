@@ -7,7 +7,9 @@ class Lazaret < Formula
 
   depends_on arch: :arm64
   depends_on :macos
-  depends_on macos: :ventura
+  on_macos do
+    depends_on macos: :ventura
+  end
 
   resource "licenses" do
     url "https://github.com/dusanx/lazaret/releases/download/v0.3.0/lazaret-aarch64-macos-licenses.txt"
